@@ -1,0 +1,4 @@
+# Unpublished portfolio concept. Remove this guard only after publication is authorized.
+[build]
+  command = "echo 'Publication blocked: this concept must remain unpublished.' >&2; exit 1"
+  publish = "."
